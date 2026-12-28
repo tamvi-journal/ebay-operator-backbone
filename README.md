@@ -11,7 +11,7 @@ npm test
 npm run demo
 ```
 
-Bản demo dùng món hàng bịa, không mở trình duyệt. Để chạy với shop thật, nối sáu hàm trong `src/adapters.mjs` với eBay và AliExpress.
+Để chạy với shop thật, nối sáu hàm trong `src/adapters.mjs` với eBay và AliExpress.
 
 ## Một món hàng đi qua những bước nào
 
