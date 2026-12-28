@@ -4,12 +4,16 @@ Quy trình tìm hàng, tính giá và chăm kệ eBay, viết thành luật ch�
 
 ## Chạy thử
 
-Cần Node 22.13 trở lên. Không phải cài thêm gói nào.
+Cần Node 22.13 trở lên, tải bản LTS ở nodejs.org. Không phải cài thêm gói nào.
+
+Trên Windows, mở thư mục này trong File Explorer, gõ `cmd` vào thanh địa chỉ rồi Enter. Trong cửa sổ hiện ra, gõ:
 
 ```
 npm test
 npm run demo
 ```
+
+Dùng PowerShell mà bị báo "running scripts is disabled" thì gõ `npm.cmd test` và `npm.cmd run demo`.
 
 Để chạy với shop thật, nối sáu hàm trong `src/adapters.mjs` với eBay và AliExpress.
 
